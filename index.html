@@ -340,6 +340,16 @@
   </div>
 </footer>
 
-<script data-goatcounter="https://wende-systeme.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+function gcEvent(name) {
+  if (window.goatcounter && window.goatcounter.count) {
+    window.goatcounter.count({ path: 'event/' + name, event: true });
+  }
+}
+document.querySelectorAll('a[href*="kostenfreies-erstgespraech"]').forEach(function(a){
+  a.addEventListener('click', function(){ gcEvent('erstgespraech-klick'); });
+});
+</script>
+<script data-goatcounter=="https://wende-systeme.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
